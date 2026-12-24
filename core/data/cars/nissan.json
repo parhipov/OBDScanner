@@ -590,6 +590,367 @@
     },
     {
       "brand": "Nissan",
+      "model": "Sentra Classic",
+      "gen": "B13",
+      "years": [
+        1992,
+        2017
+      ],
+      "engines": [
+        {
+          "liters": 1.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "note": {
+        "ru": "Sentra Classic (Tsuru / Sentra Clásico / Sunny B13 / V16 в Чили) — мексиканский B13, выпускался до 2017 года рядом с Sentra B14/B16.",
+        "en": "Sentra Classic (Tsuru / Sentra Clásico / Sunny B13 / V16 in Chile) — the Mexican B13, built until 2017 alongside the Sentra B14/B16."
+      },
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://es.wikipedia.org/wiki/Nissan_Tsuru_V16",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra"
+      ],
+      "verified": false,
+      "vin": [
+        "^(1N4|3N1|JN1)PB21.[0-9X]N",
+        "^(1N4|3N1|JN1)(DB32|FB32).[0-9X]S"
+      ]
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B11",
+      "years": [
+        1982,
+        1986
+      ],
+      "vin": [
+        "^JN1.B1",
+        "^(1N4|3N1|JN1)(PB1[1245]|SB12)"
+      ],
+      "engines": [
+        {
+          "liters": 1.6,
+          "fuel": "petrol"
+        },
+        {
+          "code": "CD17",
+          "liters": 1.7,
+          "fuel": "diesel"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B12",
+      "years": [
+        1987,
+        1990
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(PB2[12456]|GB2[1245])"
+      ],
+      "engines": [
+        {
+          "liters": 1.6,
+          "fuel": "petrol"
+        },
+        {
+          "code": "GA16i",
+          "liters": 1.6,
+          "fuel": "petrol"
+        },
+        {
+          "code": "SR20DE",
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B13",
+      "years": [
+        1991,
+        1994
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(EB3[12]|GB[23]2|GB3[12]|PB21)"
+      ],
+      "engines": [
+        {
+          "code": "GA16DE",
+          "liters": 1.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "GA16DE",
+          "liters": 2.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "SR20DE",
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "SR20DE",
+          "liters": 3.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B14",
+      "years": [
+        1995,
+        1999
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(AB41|BB41|EB3[12])"
+      ],
+      "engines": [
+        {
+          "code": "KA24",
+          "liters": 1.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "GA16",
+          "liters": 1.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "SR20",
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "obd": "left_door",
+      "note": {
+        "ru": "Гнездо под панелью слева, у двери.",
+        "en": "Socket under the dash on the left, by the door."
+      },
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra",
+        "https://github.com/idlesign/vininfo/blob/master/src/vininfo/details/nissan.py"
+      ],
+      "verified": true
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B15",
+      "years": [
+        2000,
+        2006
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(AB41|BB[45]1|[CD]B51|AB51|BB51|CB51|DB51)"
+      ],
+      "engines": [
+        {
+          "code": "QG18DE",
+          "liters": 1.8,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "SR20DE",
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "QR25DE",
+          "liters": 2.5,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B16",
+      "years": [
+        2007,
+        2012
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(AB6|BB6|CB6)"
+      ],
+      "engines": [
+        {
+          "code": "MR20DE",
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "liters": 2.5,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "code": "HEV/2.5L",
+          "liters": 2.5,
+          "fuel": "petrol"
+        },
+        {
+          "code": "VQ35DE",
+          "liters": 3.5,
+          "cyl": 6,
+          "fuel": "petrol"
+        }
+      ],
+      "obd": "left_door",
+      "note": {
+        "ru": "Гнездо под панелью слева, у двери.",
+        "en": "Socket under the dash on the left, by the door."
+      },
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra",
+        "https://github.com/idlesign/vininfo/blob/master/src/vininfo/details/nissan.py"
+      ],
+      "verified": true
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B17",
+      "years": [
+        2013,
+        2019
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(AB7|CB7A)"
+      ],
+      "engines": [
+        {
+          "liters": 1.6,
+          "cyl": 4,
+          "fuel": "petrol"
+        },
+        {
+          "liters": 1.8,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B18",
+      "years": [
+        2020,
+        2025
+      ],
+      "vin": [
+        "^(1N4|3N1|JN1)(AB8|AB7A|CB7A)"
+      ],
+      "engines": [
+        {
+          "liters": 1.6,
+          "fuel": "petrol"
+        },
+        {
+          "liters": 1.8,
+          "fuel": "petrol"
+        },
+        {
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra",
+        "https://github.com/OBDb/Nissan-Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
+      "model": "Sentra",
+      "gen": "B19",
+      "years": [
+        2026,
+        2026
+      ],
+      "vin": [
+        "^3N1AB9"
+      ],
+      "engines": [
+        {
+          "liters": 2.0,
+          "cyl": 4,
+          "fuel": "petrol"
+        }
+      ],
+      "src": [
+        "https://vpic.nhtsa.dot.gov/downloads/",
+        "https://en.wikipedia.org/wiki/Nissan_Sentra"
+      ],
+      "verified": false
+    },
+    {
+      "brand": "Nissan",
       "model": "Leaf",
       "gen": "ZE0 / AZE0",
       "years": [

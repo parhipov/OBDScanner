@@ -170,9 +170,10 @@ object CarDb {
         val brand = brandOf(vin) ?: return null
         val v = vin!!.trim().uppercase()
         val year = modelYear(v)
+        val years = listOfNotNull(year, year?.minus(30))
         val hits = families[brand.family]?.models.orEmpty().filter { m -> m.vin.any { it.containsMatchIn(v) } }
             .sortedBy { it.brand != brand.name }
-        return (hits.firstOrNull { year != null && m(it, year) } ?: hits.singleOrNull())?.let { forVin(it, v) }
+        return (hits.firstOrNull { h -> years.any { m(h, it) } } ?: hits.singleOrNull())?.let { forVin(it, v) }
     }
 
     /**
