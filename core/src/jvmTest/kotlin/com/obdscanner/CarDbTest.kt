@@ -284,6 +284,47 @@ class CarDbTest {
         assertTrue("duplicate model ids: $dup", dup.isEmpty())
     }
 
+    /** Nissan Sentra B11–B19: selectable models; OBDb/Nissan-Sentra requests cover B16–B18. */
+    @Test
+    fun nissanSentraModels() {
+        val sentra = CarDb.models.filter { it.family == "nissan" && it.model == "Sentra" }
+        assertEquals(listOf("B11", "B12", "B13", "B14", "B15", "B16", "B17", "B18", "B19"), sentra.map { it.gen })
+        assertEquals(1982..1986, sentra.first().years)
+        assertEquals(1987..1990, sentra[1].years)
+        val b14 = sentra.single { it.gen == "B14" }
+        assertEquals(1995..1999, b14.years)
+        assertEquals(listOf("KA24", "GA16", "SR20"), b14.engines.map { it.code })
+        assertEquals("B14", CarDb.detect("1N4AB41D9TC000000")?.gen)
+        assertEquals("B16", CarDb.detect("3N1AB6AP3AL000000")?.gen)
+        assertEquals("Sentra Classic", CarDb.detect("3N1PB21A5N4000000")?.model)
+        assertEquals("Sentra Classic", CarDb.detect("3N1DB32A1S4000000")?.model)
+        // vPIC-listed Sentra VIN patterns for the other generations.
+        val vpic = mapOf(
+            "JN1CB11B0D4000000" to "B11",
+            "JN1PB2118J4000000" to "B12",
+            "JN1EB31A4N4000000" to "B13",
+            "1N4AB41A9T4000000" to "B14",
+            "3N1AB51A42C000000" to "B15",
+            "3N1AB6AE5AC000000" to "B16",
+            "3N1AB7AE2F9000000" to "B17",
+            "3N1AB8BV1PL000000" to "B18",
+            "3N1AB9BV1TL000000" to "B19",
+        )
+        for ((vin, gen) in vpic) assertEquals("$vin -> $gen", gen, CarDb.detect(vin)?.gen)
+        assertEquals("left_door", b14.obd)
+        val nissan = CarDb.family("nissan")!!
+        val b16 = nissan.commandsFor(sentra.single { it.gen == "B16" })
+        assertTrue(b16.any { it.req == 0x7E0 && it.did == 0x1186 })
+        assertTrue(b16.all { it.models.isEmpty() || "Sentra" in it.models })
+        val b18 = nissan.commandsFor(sentra.single { it.gen == "B18" })
+        assertTrue(b18.any { it.req == 0x743 && it.did == 0x0E01 })
+        assertTrue(CarDb.models.none { it.family == "nissan" && it.model == "Tsuru" })
+        val classic = CarDb.models.filter { it.family == "nissan" && it.model == "Sentra Classic" }
+        assertEquals(listOf("B13"), classic.map { it.gen })
+        assertEquals(1992..2017, classic.single().years)
+        assertEquals(listOf(1.6, 2.0), classic.single().engines.map { it.liters })
+    }
+
     /** Renault-platform modules answer on +0x20 (743 → 763); an OBDb command without a reply id must follow that. */
     @Test
     fun renaultReplyOffset() {
